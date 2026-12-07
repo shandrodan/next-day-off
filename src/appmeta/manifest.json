@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.shandrodan.day-off",
+  "name": "Next Day Off",
+  "version": "0.1.0",
+  "api_version": "27.14.0",
+  "description": "Countdown to the next public holiday or long weekend, for the BUSY Bar.",
+  "author": "shandrodan"
+}

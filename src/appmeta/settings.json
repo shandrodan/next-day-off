@@ -1,0 +1,264 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "country": {
+      "type": "enum",
+      "label": "Country",
+      "description": "Whose public holidays to count down to. Regional holidays are not included.",
+      "default": "US",
+      "options": [
+        {
+          "value": "US",
+          "label": "United States"
+        },
+        {
+          "value": "GB",
+          "label": "United Kingdom"
+        },
+        {
+          "value": "CA",
+          "label": "Canada"
+        },
+        {
+          "value": "AU",
+          "label": "Australia"
+        },
+        {
+          "value": "NZ",
+          "label": "New Zealand"
+        },
+        {
+          "value": "IE",
+          "label": "Ireland"
+        },
+        {
+          "value": "DE",
+          "label": "Germany"
+        },
+        {
+          "value": "FR",
+          "label": "France"
+        },
+        {
+          "value": "ES",
+          "label": "Spain"
+        },
+        {
+          "value": "IT",
+          "label": "Italy"
+        },
+        {
+          "value": "PT",
+          "label": "Portugal"
+        },
+        {
+          "value": "NL",
+          "label": "Netherlands"
+        },
+        {
+          "value": "BE",
+          "label": "Belgium"
+        },
+        {
+          "value": "AT",
+          "label": "Austria"
+        },
+        {
+          "value": "CH",
+          "label": "Switzerland"
+        },
+        {
+          "value": "SE",
+          "label": "Sweden"
+        },
+        {
+          "value": "NO",
+          "label": "Norway"
+        },
+        {
+          "value": "DK",
+          "label": "Denmark"
+        },
+        {
+          "value": "FI",
+          "label": "Finland"
+        },
+        {
+          "value": "PL",
+          "label": "Poland"
+        },
+        {
+          "value": "CZ",
+          "label": "Czechia"
+        },
+        {
+          "value": "HU",
+          "label": "Hungary"
+        },
+        {
+          "value": "GR",
+          "label": "Greece"
+        },
+        {
+          "value": "JP",
+          "label": "Japan"
+        },
+        {
+          "value": "KR",
+          "label": "South Korea"
+        },
+        {
+          "value": "SG",
+          "label": "Singapore"
+        },
+        {
+          "value": "BR",
+          "label": "Brazil"
+        },
+        {
+          "value": "MX",
+          "label": "Mexico"
+        },
+        {
+          "value": "AR",
+          "label": "Argentina"
+        },
+        {
+          "value": "ZA",
+          "label": "South Africa"
+        }
+      ]
+    },
+    "count_mode": {
+      "type": "enum",
+      "label": "Count",
+      "description": "Calendar days, or Monday to Friday only (public holidays not removed).",
+      "default": "calendar",
+      "options": [
+        {
+          "value": "calendar",
+          "label": "Calendar days"
+        },
+        {
+          "value": "working",
+          "label": "Working days"
+        }
+      ]
+    },
+    "color": {
+      "type": "enum",
+      "label": "Colour",
+      "description": "The colour of the progress toward the next day off.",
+      "default": "amber",
+      "options": [
+        {
+          "value": "amber",
+          "label": "Amber"
+        },
+        {
+          "value": "pink",
+          "label": "Soft pink"
+        },
+        {
+          "value": "mandarine",
+          "label": "Mandarine"
+        },
+        {
+          "value": "pistachio",
+          "label": "Pistachio"
+        },
+        {
+          "value": "lavender",
+          "label": "Lavender"
+        },
+        {
+          "value": "sky",
+          "label": "Sky"
+        }
+      ]
+    },
+    "public_holidays": {
+      "type": "boolean",
+      "label": "Public holidays",
+      "description": "Off: show only your own days below.",
+      "default": true
+    },
+    "custom": {
+      "type": "group",
+      "label": "Your days off",
+      "fields": {
+        "d1": {
+          "type": "string",
+          "label": "Day 1",
+          "description": "Date and name, e.g. 2026-12-24 Office closed",
+          "default": "",
+          "max_length": 48
+        },
+        "d2": {
+          "type": "string",
+          "label": "Day 2",
+          "description": "Date and name, e.g. 2026-12-24 Office closed",
+          "default": "",
+          "max_length": 48
+        },
+        "d3": {
+          "type": "string",
+          "label": "Day 3",
+          "description": "Date and name, e.g. 2026-12-24 Office closed",
+          "default": "",
+          "max_length": 48
+        },
+        "d4": {
+          "type": "string",
+          "label": "Day 4",
+          "description": "Date and name, e.g. 2026-12-24 Office closed",
+          "default": "",
+          "max_length": 48
+        },
+        "d5": {
+          "type": "string",
+          "label": "Day 5",
+          "description": "Date and name, e.g. 2026-12-24 Office closed",
+          "default": "",
+          "max_length": 48
+        },
+        "d6": {
+          "type": "string",
+          "label": "Day 6",
+          "description": "Date and name, e.g. 2026-12-24 Office closed",
+          "default": "",
+          "max_length": 48
+        },
+        "d7": {
+          "type": "string",
+          "label": "Day 7",
+          "description": "Date and name, e.g. 2026-12-24 Office closed",
+          "default": "",
+          "max_length": 48
+        },
+        "d8": {
+          "type": "string",
+          "label": "Day 8",
+          "description": "Date and name, e.g. 2026-12-24 Office closed",
+          "default": "",
+          "max_length": 48
+        },
+        "d9": {
+          "type": "string",
+          "label": "Day 9",
+          "description": "Date and name, e.g. 2026-12-24 Office closed",
+          "default": "",
+          "max_length": 48
+        },
+        "d10": {
+          "type": "string",
+          "label": "Day 10",
+          "description": "Date and name, e.g. 2026-12-24 Office closed",
+          "default": "",
+          "max_length": 48
+        }
+      }
+    }
+  }
+}
